@@ -33,15 +33,16 @@ Dr. Jonghye Woo is an Associate Professor in the Department of Radiology at Harv
 - Guest Editor, Themed Series of APSIPA Transactions on Signal and Information Processing on "AI in healthcare"
 - Topic (Guest) Associate Editor, “Machine Learning with Big Data in Neuroimaging,” Frontiers in Neuroscience
 - Guest Editor, PLOS Computational Biology
-- Area Chair and Program Committee, MICCAI, 2026
-- Special Session Co-chair, "Application of Generative AI in Healthcare", IEEE ICIP, 2025
-- Organizing Committee (CLINICCAI), Poster Session Chair, Panel Moderator/Discussant, MICCAI, 2025
 - Organizing Committee (CLINICCAI), MICCAI, 2027
-- Area Chair, Poster Session Chair, and Program Committee, MICCAI, 2023-2024
+- Area Chair and Program Committee, MICCAI, 2026
+- Session Co-chair, IEEE EMBC, 2026
+- IEEE ISBI Technical Program Committee (Reviewer), 2025–Present
+- Organizing Committee (CLINICCAI), Poster Session Chair, Panel Moderator/Discussant, MICCAI, 2025
+- Special Session Co-chair, “Application of Generative AI in Healthcare,” IEEE ICIP, 2025
+- Session Chair and Program Committee, SPIE Medical Imaging: Image Processing, 2023–Present
+- Area Chair, Poster Session Chair, and Program Committee, MICCAI, 2023–2024
 - Co-Chair, MICCAI Workshop on Time-Series Data Analytics and Learning, MICCAI, 2023
-- Session Chair and Program Committee, SPIE Medical Imaging: Image Processing, 2023-Present
-- IEEE ISBI Technical Program Committee (Reviewer), 2025-Present
-- IEEE EMBC Session Co-chair, 2026
+
 
 ### Awards & Honors
 - Sadaoki Furui Prize Paper Award (Best Overview Paper; Senior Author), APSIPA, 2025
